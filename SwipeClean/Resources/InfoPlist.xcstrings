@@ -1,0 +1,57 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "CFBundleDisplayName": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swipe Clean"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swipe Clean"
+          }
+        }
+      }
+    },
+    "NSPhotoLibraryUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swipe Clean needs access to your photo library so you can review photos on this iPhone. Photos never leave your device."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يحتاج سوايب كلين إلى الوصول إلى مكتبة الصور لمراجعة الصور على هذا الآيفون. الصور لا تغادر جهازك."
+          }
+        }
+      }
+    },
+    "NSPhotoLibraryAddUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swipe Clean needs permission to update favorites and delete photos you confirm. Changes stay on this iPhone."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يحتاج سوايب كلين إلى إذن لتحديث المفضلة وحذف الصور التي تؤكدها. التغييرات تبقى على هذا الآيفون."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
