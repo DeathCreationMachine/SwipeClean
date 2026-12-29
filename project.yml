@@ -1,0 +1,77 @@
+name: SwipeClean
+options:
+  bundleIdPrefix: com.khalidsaif
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+  developmentLanguage: en
+packages:
+  RevenueCat:
+    url: https://github.com/RevenueCat/purchases-ios-spm.git
+    from: 5.14.0
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_STYLE: Automatic
+    "CODE_SIGN_IDENTITY[sdk=iphonesimulator*]": "-"
+    TARGETED_DEVICE_FAMILY: "1"
+    SUPPORTS_MACCATALYST: NO
+    SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO
+    SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD: NO
+    SWIFT_EMIT_LOC_STRINGS: YES
+    LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+targets:
+  SwipeClean:
+    type: application
+    platform: iOS
+    sources:
+      - path: SwipeClean
+    dependencies:
+      - package: RevenueCat
+        product: RevenueCat
+      - sdk: Photos.framework
+      - sdk: PhotosUI.framework
+      - sdk: StoreKit.framework
+      - sdk: AVFoundation.framework
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.khalidsaif.swipeclean
+        PRODUCT_NAME: SwipeClean
+        TARGETED_DEVICE_FAMILY: "1"
+        INFOPLIST_FILE: SwipeClean/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        ENABLE_PREVIEWS: YES
+        GENERATE_INFOPLIST_FILE: NO
+        SWIFT_VERSION: "5.0"
+  SwipeCleanTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: Tests/UnitTests
+    dependencies:
+      - target: SwipeClean
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.khalidsaif.swipeclean.tests
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_VERSION: "5.0"
+schemes:
+  SwipeClean:
+    build:
+      targets:
+        SwipeClean: all
+    run:
+      config: Debug
+      storeKitConfiguration: StoreKit/SwipeClean.storekit
+    test:
+      config: Debug
+      targets:
+        - name: SwipeCleanTests
+    archive:
+      config: Release
