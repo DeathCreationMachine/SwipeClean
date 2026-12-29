@@ -10,7 +10,7 @@
 		<string>en</string>
 	</array>
 	<key>CFBundleDisplayName</key>
-	<string>Swipe Clean</string>
+	<string>SwipeBloom</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -32,11 +32,11 @@
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>NSPhotoLibraryUsageDescription</key>
-	<string>Swipe Clean needs access to your photo library so you can review photos on this iPhone. Photos never leave your device.</string>
+	<string>SwipeBloom needs access to your photo library so you can review photos on this iPhone. Photos never leave your device.</string>
 	<key>NSPhotoLibraryAddUsageDescription</key>
-	<string>Swipe Clean needs permission to update favorites and delete photos you confirm. Changes stay on this iPhone.</string>
+	<string>SwipeBloom needs permission to update favorites and delete photos you confirm. Changes stay on this iPhone.</string>
 	<key>RC_API_KEY</key>
-	<string>YOUR_REVENUECAT_PUBLIC_API_KEY</string>
+	<string>appl_rEeYSaBjmKQQCiYohkMHaRoXnqr</string>
 	<key>UIApplicationSceneManifest</key>
 	<dict>
 		<key>UIApplicationSupportsMultipleScenes</key>

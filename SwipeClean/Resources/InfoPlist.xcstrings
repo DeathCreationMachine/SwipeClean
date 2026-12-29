@@ -7,13 +7,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Swipe Clean"
+            "value": "SwipeBloom"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "Swipe Clean"
+            "value": "سوايب بلوم"
           }
         }
       }
@@ -24,13 +24,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Swipe Clean needs access to your photo library so you can review photos on this iPhone. Photos never leave your device."
+            "value": "SwipeBloom needs access to your photo library so you can review photos on this iPhone. Photos never leave your device."
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "يحتاج سوايب كلين إلى الوصول إلى مكتبة الصور لمراجعة الصور على هذا الآيفون. الصور لا تغادر جهازك."
+            "value": "يحتاج سوايب بلوم إلى الوصول إلى مكتبة الصور لمراجعة الصور على هذا الآيفون. الصور لا تغادر جهازك."
           }
         }
       }
@@ -41,13 +41,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Swipe Clean needs permission to update favorites and delete photos you confirm. Changes stay on this iPhone."
+            "value": "SwipeBloom needs permission to update favorites and delete photos you confirm. Changes stay on this iPhone."
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "يحتاج سوايب كلين إلى إذن لتحديث المفضلة وحذف الصور التي تؤكدها. التغييرات تبقى على هذا الآيفون."
+            "value": "يحتاج سوايب بلوم إلى إذن لتحديث المفضلة وحذف الصور التي تؤكدها. التغييرات تبقى على هذا الآيفون."
           }
         }
       }

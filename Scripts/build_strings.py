@@ -18,7 +18,7 @@ STRINGS = {
     "onboarding.3.title": ("Stays on this iPhone", "يبقى على هذا الآيفون"),
     "onboarding.3.body": ("No account. No uploads. Your photos never leave the device.", "بلا حساب وبلا رفع. صورك لا تغادر الجهاز أبداً."),
     "onboarding.permission.title": ("Allow Photos to start", "اسمح بالصور للبدء"),
-    "onboarding.permission.body": ("Swipe Clean needs your library to show the next card. Limited access works too — you can add more photos later.", "يحتاج التطبيق إلى مكتبتك لعرض البطاقة التالية. الوصول المحدود يعمل أيضاً، ويمكنك إضافة المزيد لاحقاً."),
+    "onboarding.permission.body": ("SwipeBloom needs your library to show the next card. Limited access works too — you can add more photos later.", "يحتاج التطبيق إلى مكتبتك لعرض البطاقة التالية. الوصول المحدود يعمل أيضاً، ويمكنك إضافة المزيد لاحقاً."),
     "onboarding.next": ("Continue", "متابعة"),
     "onboarding.allow": ("Allow Photos", "السماح بالصور"),
     "onboarding.later": ("Not now", "ليس الآن"),
@@ -31,7 +31,7 @@ STRINGS = {
     "home.limited.body": ("Only the photos you picked are visible. Add more whenever you want.", "تظهر فقط الصور التي اخترتها. أضف المزيد متى شئت."),
     "home.limited.action": ("Choose more photos", "اختيار المزيد من الصور"),
     "home.denied.title": ("Photos access is off", "الوصول إلى الصور متوقف"),
-    "home.denied.body": ("Turn Photos on in Settings so Swipe Clean can show your library.", "فعّل الصور من الإعدادات حتى يعرض التطبيق مكتبتك."),
+    "home.denied.body": ("Turn Photos on in Settings so SwipeBloom can show your library.", "فعّل الصور من الإعدادات حتى يعرض التطبيق مكتبتك."),
     "home.denied.action": ("Open Settings", "فتح الإعدادات"),
     "home.trash.title": ("Review trash", "مراجعة سلة الحذف"),
     "home.trash.body": ("%d items · %@", "%d عناصر · %@"),
@@ -64,7 +64,7 @@ STRINGS = {
     "trash.systemConfirm": ("iOS will ask you to confirm before anything is deleted.", "سيطلب iOS تأكيدك قبل حذف أي شيء."),
     "trash.delete": ("Delete selected", "حذف المحدد"),
     "trash.restoreSelected": ("Keep selected instead", "الإبقاء على المحدد"),
-    "paywall.title": ("Swipe Clean Pro", "سوايب كلين برو"),
+    "paywall.title": ("SwipeBloom Pro", "سوايب بلوم برو"),
     "paywall.reason.default": ("Unlimited deletes, duplicate cleanup, and big-video piles.", "حذف بلا حدود، وتنظيف المكررات، وأكوام الفيديو الكبيرة."),
     "paywall.reason.limit": ("You hit today’s free delete limit. Pro keeps the streak going.", "وصلت إلى حد الحذف المجاني اليوم. برو يبقي السلسلة مستمرة."),
     "paywall.reason.proPile": ("Duplicates and big videos are part of Pro.", "المكررات والفيديوهات الكبيرة جزء من برو."),
@@ -115,14 +115,14 @@ STRINGS = {
 }
 
 INFO = {
-    "CFBundleDisplayName": ("Swipe Clean", "Swipe Clean"),
+    "CFBundleDisplayName": ("SwipeBloom", "سوايب بلوم"),
     "NSPhotoLibraryUsageDescription": (
-        "Swipe Clean needs access to your photo library so you can review photos on this iPhone. Photos never leave your device.",
-        "يحتاج سوايب كلين إلى الوصول إلى مكتبة الصور لمراجعة الصور على هذا الآيفون. الصور لا تغادر جهازك.",
+        "SwipeBloom needs access to your photo library so you can review photos on this iPhone. Photos never leave your device.",
+        "يحتاج سوايب بلوم إلى الوصول إلى مكتبة الصور لمراجعة الصور على هذا الآيفون. الصور لا تغادر جهازك.",
     ),
     "NSPhotoLibraryAddUsageDescription": (
-        "Swipe Clean needs permission to update favorites and delete photos you confirm. Changes stay on this iPhone.",
-        "يحتاج سوايب كلين إلى إذن لتحديث المفضلة وحذف الصور التي تؤكدها. التغييرات تبقى على هذا الآيفون.",
+        "SwipeBloom needs permission to update favorites and delete photos you confirm. Changes stay on this iPhone.",
+        "يحتاج سوايب بلوم إلى إذن لتحديث المفضلة وحذف الصور التي تؤكدها. التغييرات تبقى على هذا الآيفون.",
     ),
 }
 

@@ -86,7 +86,7 @@ jobs:
         if: always()
         run: |
           {
-            echo "### Swipe Clean CI"
+            echo "### SwipeBloom CI"
             echo "- Xcode: $(xcodebuild -version | head -1)"
             echo "- Simulator: ${{ steps.sim.outputs.name }}"
             grep -E "Executed .* tests|Test run with" ci-artifacts/test.log | tail -3 | sed 's/^/- /' || true

@@ -67,7 +67,7 @@ struct OnboardingView: View {
                     .font(.system(size: 58, weight: .bold))
                     .foregroundStyle(tint)
             }
-            Text(AppConfig.displayName)
+            Text(verbatim: AppConfig.localizedDisplayName)
                 .font(Theme.rounded(.caption, weight: .bold))
                 .foregroundStyle(Theme.gold)
                 .textCase(.uppercase)

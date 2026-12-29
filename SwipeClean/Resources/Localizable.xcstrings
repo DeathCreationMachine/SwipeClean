@@ -228,7 +228,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Swipe Clean needs your library to show the next card. Limited access works too — you can add more photos later."
+            "value": "SwipeBloom needs your library to show the next card. Limited access works too — you can add more photos later."
           }
         },
         "ar": {
@@ -449,7 +449,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Turn Photos on in Settings so Swipe Clean can show your library."
+            "value": "Turn Photos on in Settings so SwipeBloom can show your library."
           }
         },
         "ar": {
@@ -1010,13 +1010,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Swipe Clean Pro"
+            "value": "SwipeBloom Pro"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "سوايب كلين برو"
+            "value": "سوايب بلوم برو"
           }
         }
       }

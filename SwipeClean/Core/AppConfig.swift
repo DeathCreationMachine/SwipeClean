@@ -3,7 +3,14 @@ import Foundation
 /// Single Swift source for the user-facing app name and store identifiers.
 /// The Home Screen name also lives in Info.plist `CFBundleDisplayName` (kept in sync with `displayName`).
 enum AppConfig {
-    static let displayName = "Swipe Clean"
+    static let displayName = "SwipeBloom"
+    static let displayNameArabic = "سوايب بلوم"
+
+    /// Brand shown inside the app; follows the in-app language (Arabic UI shows the Arabic name).
+    @MainActor
+    static var localizedDisplayName: String {
+        LanguageStore.shared.isArabic ? displayNameArabic : displayName
+    }
     static let ownerBrand = "SQUiDSAiF"
     static let supportEmail = "squidsaifsupport@gmail.com"
     static let bundleID = "com.khalidsaif.swipeclean"

@@ -34,7 +34,7 @@ struct HomeView: View {
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .principal) {
-                    Text(AppConfig.displayName)
+                    Text(verbatim: AppConfig.localizedDisplayName)
                         .font(Theme.rounded(.headline, weight: .heavy))
                         .foregroundStyle(Theme.text)
                 }

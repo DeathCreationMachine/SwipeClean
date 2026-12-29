@@ -10,7 +10,7 @@
       "internalID" : "lifetime",
       "localizations" : [
         {
-          "description" : "Unlock Swipe Clean Pro forever.",
+          "description" : "Unlock SwipeBloom Pro forever.",
           "displayName" : "Pro Lifetime",
           "locale" : "en_US"
         }
@@ -34,7 +34,7 @@
       "localizations" : [
 
       ],
-      "name" : "Swipe Clean Pro",
+      "name" : "SwipeBloom Pro",
       "subscriptions" : [
         {
           "adHocOffers" : [

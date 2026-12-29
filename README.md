@@ -1,6 +1,6 @@
-# Swipe Clean
+# SwipeBloom
 
-Native iOS photo-library declutter app. Working display name: **Swipe Clean**. Bundle ID: `com.khalidsaif.swipeclean`.
+Native iOS photo-library declutter app. Working display name: **SwipeBloom**. Bundle ID: `com.khalidsaif.swipeclean`.
 
 Photos stay on the iPhone. There is no account and no photo upload.
 
