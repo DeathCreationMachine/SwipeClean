@@ -1,6 +1,7 @@
 import Combine
 import Foundation
 import Photos
+import PhotosUI
 import StoreKit
 import SwiftUI
 import UIKit
@@ -36,12 +37,17 @@ final class AppModel: ObservableObject {
     }
 
     init(
-        settings: SettingsStore = SettingsStore(),
-        language: LanguageStore = .shared,
-        progress: ProgressStore = ProgressStore(),
-        library: PhotoLibraryService = PhotoLibraryService(),
-        purchases: PurchaseStore = PurchaseStore()
+        settings: SettingsStore? = nil,
+        language: LanguageStore? = nil,
+        progress: ProgressStore? = nil,
+        library: PhotoLibraryService? = nil,
+        purchases: PurchaseStore? = nil
     ) {
+        let settings = settings ?? SettingsStore()
+        let language = language ?? .shared
+        let progress = progress ?? ProgressStore()
+        let library = library ?? PhotoLibraryService()
+        let purchases = purchases ?? PurchaseStore()
         self.settings = settings
         self.language = language
         self.progress = progress

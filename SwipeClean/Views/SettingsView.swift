@@ -26,7 +26,7 @@ struct SettingsView: View {
                 }
 
                 Section(L10n.t("settings.appearance")) {
-                    Picker(L10n.t("settings.appearance"), selection: $model.settings.appearance) {
+                    Picker(L10n.t("settings.appearance"), selection: Binding(get: { model.settings.appearance }, set: { model.settings.appearance = $0 })) {
                         ForEach(AppearanceChoice.allCases) { choice in
                             Text(L10n.t(choice.titleKey)).tag(choice)
                         }
@@ -35,8 +35,8 @@ struct SettingsView: View {
                 }
 
                 Section(L10n.t("settings.feel")) {
-                    Toggle(L10n.t("settings.sounds"), isOn: $model.settings.soundsEnabled)
-                    Toggle(L10n.t("settings.haptics"), isOn: $model.settings.hapticsEnabled)
+                    Toggle(L10n.t("settings.sounds"), isOn: Binding(get: { model.settings.soundsEnabled }, set: { model.settings.soundsEnabled = $0 }))
+                    Toggle(L10n.t("settings.haptics"), isOn: Binding(get: { model.settings.hapticsEnabled }, set: { model.settings.hapticsEnabled = $0 }))
                 }
 
                 Section(L10n.t("settings.pro")) {
